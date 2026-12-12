@@ -2,7 +2,7 @@
 
 صفحة واحدة بتجمع ٣٠ شخصية من عالم Italian brainrot: صورة كل شخصية، اسمها، ووصف قصير بالعربي. دوس على أي كارت تسمع الشخصية وهي بتعرّف بنفسها بصوتها الأصلي من الفيديو.
 
-**جرّبها من هنا:** https://kirollosu-lang.github.io/brainrot-characters/
+**جرّبها من هنا:** https://ezzayeg.github.io/brainrot-characters/
 
 ## المميزات
 
@@ -29,7 +29,7 @@
 
 A single-page web app that shows 30 Italian brainrot characters, each with its picture, name and a short Arabic description. Tap a card to hear the character introduce itself in its original voice.
 
-**Live demo:** https://kirollosu-lang.github.io/brainrot-characters/
+**Live demo:** https://ezzayeg.github.io/brainrot-characters/
 
 - Everything lives in one `index.html`: images and audio are embedded as base64, so it runs offline with no build step and no external dependencies.
 - Arabic RTL interface, built mobile first.
