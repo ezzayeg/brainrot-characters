@@ -15,6 +15,10 @@
 
 افتح `index.html` في أي متصفح. مفيش build ولا dependencies.
 
+## تطبيق الأندرويد (APK)
+
+نسخة APK جاهزة للتحميل من صفحة الـReleases: <https://github.com/ezzayeg/brainrot-characters/releases/latest> — نزّل `ItalianBrainrot-1.0.apk` وافتحه على الأندرويد (لازم تسمح بالتثبيت من مصدر غير معروف).
+
 ## المصادر
 
 - الأسماء والوصف: مقال Italian brainrot على ويكيبيديا، وقايمة الشخصيات على brainrotify.
@@ -34,6 +38,8 @@ A single-page web app that shows 30 Italian brainrot characters, each with its p
 - Everything lives in one `index.html`: images and audio are embedded as base64, so it runs offline with no build step and no external dependencies.
 - Arabic RTL interface, built mobile first.
 - Plain HTML, CSS and JavaScript.
+
+**Android APK:** download `ItalianBrainrot-1.0.apk` from the [latest release](https://github.com/ezzayeg/brainrot-characters/releases/latest).
 
 **Sources:** names and descriptions come from Wikipedia's Italian brainrot article and the brainrotify character list. Images are AI generated, mostly from Wikimedia Commons (Tric Trac Baraboom uses an illustration because no image was available). Audio clips are taken from the original character videos, not generated.
 
